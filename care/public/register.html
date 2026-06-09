@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MedRush - Register</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page">
+    <div class="card auth-card">
+      <h1>MedRush</h1>
+      <h2>Register</h2>
+
+      <input id="rname" type="text" placeholder="Name" oninput="this.value=this.value.replace(/[^A-Za-z ]/g,'')">
+      <input id="remail" type="email" placeholder="Email">
+      <input id="rphone" type="text" placeholder="Phone" oninput="this.value=this.value.replace(/[^0-9]/g,'')">
+      <input id="rpass" type="password" placeholder="Password">
+
+      <button onclick="register()">Register</button>
+      <button class="secondary" onclick="location.href='login.html'">Go to Login</button>
+      <button class="ghost" onclick="location.href='about.html'">About Us</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

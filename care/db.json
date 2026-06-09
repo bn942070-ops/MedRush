@@ -1,0 +1,38 @@
+{
+  "users": [
+    {
+      "id": 1780936699564,
+      "name": "karn",
+      "email": "karanbuddu279@gmail.com",
+      "phone": "8050245881",
+      "passwordHash": "$2b$10$l7eVQIHE6uZ190XraUI0ceDULbwC/iHzS4Jr4EDEPLHy4I1ZboDpW",
+      "role": "patient"
+    },
+    {
+      "id": 1780941594839,
+      "name": "buddu karan",
+      "email": "nihal2005@gmail.com",
+      "phone": "8050245881",
+      "passwordHash": "$2b$10$/QZiPPaxG1Qm1XD6uNkryus94hrkGDk74/9vNpyesWO7ddy1CDPEu",
+      "role": "patient"
+    },
+    {
+      "id": 1780942672836,
+      "name": "karan",
+      "email": "karan205@gmail.com",
+      "phone": "8050245881",
+      "passwordHash": "$2b$10$2djH9ApS.SvHWOhCbseH/u0kKWUwL1B7FIg/pPG1AMjn.GPXQ3Ad2",
+      "role": "patient"
+    },
+    {
+      "id": 1780942896790,
+      "name": "karan",
+      "email": "kavitha205@gmail.com",
+      "phone": "8050245881",
+      "passwordHash": "$2b$10$EjDYYDTye1PwqduxGwWfC.zMOsVGukHGsLT2Zf0DUfPD8Gv55Udr.",
+      "role": "patient"
+    }
+  ],
+  "patients": [],
+  "alerts": []
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MedRush - Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://maps.googleapis.com/maps/api/js?key=map&libraries=places"></script>
+</head>
+<body>
+  <div class="bg"></div>
+  <div class="container">
+    <div class="topbar">
+      <h1>MedRush</h1>
+      <div class="navbtns">
+        <button class="ghost" onclick="location.href='about.html'">About Us</button>
+        <button class="secondary" onclick="logout()">Logout</button>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Emergency Details</h2>
+        <input id="pname" placeholder="Patient Name" oninput="this.value=this.value.replace(/[^A-Za-z ]/g,'')">
+        <input id="pphone" placeholder="Phone Number" oninput="this.value=this.value.replace(/[^0-9]/g,'')">
+        <input id="etype" placeholder="Emergency Type" oninput="this.value=this.value.replace(/[^A-Za-z ]/g,'')">
+        <textarea id="symptoms" placeholder="Symptoms"></textarea>
+        <button onclick="savePatient()">Save</button>
+        <button class="danger" onclick="emergencyCall()">EMERGENCY CALL 108</button>
+      </div>
+
+      <div class="card wide">
+        <h2>Nearby Hospitals</h2>
+        <button onclick="showNearbyHospitals()">Find Hospitals Near Me</button>
+        <div id="map"></div>
+        <div id="hospitalList"></div>
+      </div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #07111f, #102a4a);
+  color: #fff;
+  min-height: 100vh;
+}
+.page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+}
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 28px;
+}
+.bg {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at top, rgba(0,173,255,.18), transparent 35%),
+              radial-gradient(circle at bottom right, rgba(255,80,120,.15), transparent 30%);
+  pointer-events: none;
+}
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+.topbar h1 {
+  margin: 0;
+  font-size: 44px;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.14);
+  backdrop-filter: blur(16px);
+  border-radius: 22px;
+  padding: 22px;
+  box-shadow: 0 12px 30px rgba(0,0,0,.25);
+}
+.auth-card, .info-card {
+  width: min(460px, 95vw);
+}
+.wide { grid-column: span 2; }
+input, textarea, button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+}
+input, textarea {
+  background: rgba(255,255,255,0.94);
+  color: #111;
+}
+textarea { min-height: 100px; resize: vertical; }
+button {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+button.secondary { background: #6b7280; }
+button.danger { background: linear-gradient(135deg, #ff416c, #ff4b2b); }
+button.ghost { background: rgba(255,255,255,0.14); }
+#map {
+  width: 100%;
+  height: 320px;
+  margin-top: 14px;
+  border-radius: 16px;
+  overflow: hidden;
+}
+.hospital {
+  margin-top: 12px;
+  padding: 14px;
+  border-radius: 14px;
+  background: rgba(255,255,255,0.08);
+}
+.navbtns {
+  display: flex;
+  gap: 10px;
+}
+@media (max-width: 768px) {
+  .wide { grid-column: span 1; }
+  .topbar { flex-direction: column; gap: 14px; }
+  .topbar h1 { font-size: 34px; }
+}

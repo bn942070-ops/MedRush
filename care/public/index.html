@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MedRush</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://maps.googleapis.com/maps/api/js?key=maps&libraries=places"></script>
+</head>
+<body>
+  <div class="bg"></div>
+
+  <div class="container">
+    <div class="hero">
+      <h1>MedRush</h1>
+      <p>Find nearby hospitals instantly and alert doctors before arrival.</p>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Register</h2>
+        <input id="rname" placeholder="Name">
+        <input id="remail" placeholder="Email">
+        <input id="rphone" placeholder="Phone">
+        <input id="rpass" type="password" placeholder="Password">
+        <button onclick="register()">Register</button>
+      </div>
+
+      <div class="card">
+        <h2>Login</h2>
+        <input id="lemail" placeholder="Email">
+        <input id="lpass" type="password" placeholder="Password">
+        <button onclick="login()">Login</button>
+        <button class="secondary" onclick="forgotPassword()">Forgot Password</button>
+      </div>
+
+      <div class="card wide">
+        <h2>Emergency Details</h2>
+        <input id="pname" placeholder="Patient Name">
+        <input id="pphone" placeholder="Phone Number">
+        <input id="etype" placeholder="Emergency Type">
+        <textarea id="symptoms" placeholder="Symptoms"></textarea>
+        <button onclick="savePatient()">Save Simple Details</button>
+        <button class="danger" onclick="emergencyCall()">EMERGENCY CALL 108</button>
+      </div>
+
+      <div class="card wide">
+        <h2>Nearby Hospitals</h2>
+        <button onclick="showNearbyHospitals()">Find Hospitals Near Me</button>
+        <div id="map"></div>
+        <div id="hospitalList"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
